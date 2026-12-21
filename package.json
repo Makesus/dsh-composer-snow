@@ -1,0 +1,39 @@
+{
+  "name": "@local/composer-snow",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Ambient falling snow effect inside the message composer card, with theme adaptation, gentle mouse breeze, optional snow drift, and a toolbar toggle popover.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Makesus/dsh-composer-snow.git"
+  },
+  "homepage": "https://github.com/Makesus/dsh-composer-snow#readme",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

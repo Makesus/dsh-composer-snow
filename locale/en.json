@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Composer Snow",
+    "description": "Adds a gentle falling snow canvas overlay inside the message composer card. Automatically adapts to light and dark themes, supports three density presets (Light, Medium, Heavy), optional subtle snow drift, and gentle pointer breeze interaction, with a compact snowflake popover in the composer toolbar. The overlay never blocks clicks or typing and never clips menus above the card. Respects prefers-reduced-motion."
+  }
+}
