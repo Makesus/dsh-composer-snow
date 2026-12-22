@@ -6,6 +6,7 @@
 
 - **三层景深雪花 + 少量冰晶**：远景微尘、中景飘雪与近景柔光/六角冰晶雪花，配合柔和风场摇曳与闪烁。
 - **明暗主题自动适配**：监听 `document.body` 的 `data-ds-dark-theme` 属性，深色模式使用冷白微光，浅色模式使用淡冰蓝白雪，确保在两种背景下都清晰柔和。
+- **Claude 主题适配**：所有适配样式均限定在 `body[data-dsh-claude-style]` 下，让霜冻与飘雪完整覆盖 `dsh-claude-style` 的输入框与底部工具栏；不启用 Claude 主题时保持原生 DSH 效果不变。
 - **可选边缘积雪**：输入框顶部有极淡的霜光，底部会随落雪逐渐堆积起柔和的微雪丘（高度受限，不影响文字输入和按钮操作）。
 - **鼠标微风交互**：鼠标划过输入框时，附近的雪花会被轻轻吹开。
 - **工具栏雪花按钮**：在 `conversation.input.right` 注册一个紧凑的雪花图标按钮，点击弹出悬浮面板（使用 `createPortal` 渲染，不被裁剪），可开关下雪、切换雪量（轻雪 / 中雪 / 大雪）、开关边缘积雪和鼠标微风。偏好自动保存在 `localStorage`（`dsh.composer-snow.v1`）。
@@ -54,8 +55,8 @@ pnpm 对 `github:` 简写默认使用 SSH，需要该设备已配置 GitHub SSH 
 
 ### 方式三：Release `.tgz`（备选，不需要 Git）
 
-从 [v1.0.0 Release](https://github.com/Makesus/dsh-composer-snow/releases/tag/v1.0.0) 下载 `local-composer-snow-1.0.0.tgz`，或在「添加插件」中粘贴该资产的直链：
+从 [v1.1.0 Release](https://github.com/Makesus/dsh-composer-snow/releases/tag/v1.1.0) 下载 `local-composer-snow-1.1.0.tgz`，或在「添加插件」中粘贴该资产的直链：
 
 ```text
-https://github.com/Makesus/dsh-composer-snow/releases/download/v1.0.0/local-composer-snow-1.0.0.tgz
+https://github.com/Makesus/dsh-composer-snow/releases/download/v1.1.0/local-composer-snow-1.1.0.tgz
 ```

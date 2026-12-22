@@ -1,6 +1,6 @@
 {
   "name": "@local/composer-snow",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
   "description": "Ambient falling snow effect inside the message composer card, with theme adaptation, gentle mouse breeze, optional snow drift, and a toolbar toggle popover.",
